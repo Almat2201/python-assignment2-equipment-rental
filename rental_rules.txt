@@ -1,0 +1,5 @@
+Equipment rental rules
+Return the equipment on time and in good condition.
+
+A rental of 7 days or more is a long-term rental.
+Report any damage to the rental office immediately.

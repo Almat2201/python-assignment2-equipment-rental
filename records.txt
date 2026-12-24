@@ -1,0 +1,11 @@
+Aigerim;tools;returned;2;TOL-101
+Daniyar;cameras;overdue;9;CAM-201
+Madina;tools;returned;5;TOL-102
+Aigerim;cameras;overdue;7;CAM-202
+Timur;tools;overdue;12;TOL-103
+Daniyar;tools;returned;3;TOL-104
+Madina;cameras;returned;4;CAM-203
+Sanzhar;cameras;returned;6;CAM-204
+Timur;cameras;returned;1;CAM-205
+Erlan;cameras;overdue;8;CAM-206
+Aigerim;tools;returned;10;TOL-105
